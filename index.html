@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Birthday & New Year Surprise</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: white;
+      text-align: center;
+      transition: background 0.8s;
+    }
+
+    .container {
+      padding: 40px 20px;
+    }
+
+    .switch {
+      font-size: 20px;
+      padding: 10px 20px;
+      cursor: pointer;
+      border: none;
+      border-radius: 8px;
+      background: #444;
+      color: white;
+    }
+
+    .light-on {
+      background: #fff6cc;
+      color: #111;
+    }
+
+    .bulb {
+      font-size: 80px;
+      margin: 20px 0;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    h1 {
+      font-size: 40px;
+      margin-top: 20px;
+    }
+
+    .balloons {
+      font-size: 40px;
+    }
+
+    .cake {
+      font-size: 60px;
+      margin: 20px 0;
+    }
+
+    .scroll {
+      margin-top: 100px;
+      padding-bottom: 100px;
+    }
+
+    .fireworks {
+      font-size: 50px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <!-- Light Switch -->
+    <button class="switch" onclick="turnOn()">Turn ON the Light 💡</button>
+
+    <div id="bulb" class="bulb">💡</div>
+
+    <!-- Birthday Message -->
+    <div id="message" class="hidden">
+      <h1>
+        🎈 Happy Birthday <br>
+        Piyu Mami! 🎈
+      </h1>
+
+      <div class="balloons">🎈🎈🎈</div>
+      <div class="cake">🎂</div>
+
+      <p>Scroll down ⬇️</p>
+    </div>
+
+    <!-- New Year Section -->
+    <div id="newyear" class="scroll hidden">
+      <div class="fireworks">🎆🎇🎆</div>
+      <h2>✨ Happy New Year ✨</h2>
+      <div class="fireworks">🎇🎆🎇</div>
+    </div>
+
+  </div>
+
+  <script>
+    function turnOn() {
+      document.body.classList.add("light-on");
+      document.getElementById("bulb").textContent = "💡✨";
+      document.getElementById("message").classList.remove("hidden");
+      document.getElementById("newyear").classList.remove("hidden");
+    }
+  </script>
+</body>
+</html>
+
